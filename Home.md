@@ -10,3 +10,6 @@ This contains outlines, discussions, and pseudo code for our project.
 
 ### Classifier
 [[Naive Bayes Classifier]]
+
+### Data
+[[Data]]
