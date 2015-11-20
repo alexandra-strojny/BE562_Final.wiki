@@ -1,4 +1,4 @@
-## Parameter 1: Corregulation
+## Parameter 1: Coregulation
 
 #### Our proposal says:
 A similar change in expression levels of the TF and query gene in response to varying concentrations of inducing agents is an indicator of a linked TF and query promoter, and can be evaluated numerically.
