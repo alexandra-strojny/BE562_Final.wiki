@@ -2,7 +2,7 @@
 This contains outlines, discussions, and pseudo code for our project.
 
 ### Parameters
-[[Parameter 1: Corregulation]]
+[[Parameter 1: Coregulation]]
 
 [[Parameter 2: Distance]]
 
