@@ -7,3 +7,6 @@ The first parameter, the coregulation of genes and TFs would be taken from RNA-s
 
 [[Data]]
 
+#### Outline:
+* How do we expect these to be coregulated? I don't think just identifying "both are increased" or "both are decreased" is enough, but I don't know enough about models of gene expression. 
+
